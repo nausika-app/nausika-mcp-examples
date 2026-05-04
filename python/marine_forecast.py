@@ -8,7 +8,7 @@ import httpx
 from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
 
-SERVER_URL = "https://mcp.nausika.app/mcp"
+SERVER_URL = "https://mcp.nausika.app"
 TOOL_NAME = "nausika_marine_forecast"
 ARGS = {"latitude": 41.387, "longitude": 9.155}
 

@@ -19,7 +19,7 @@ npm start
 
 ## What it does
 
-Constructs a `StreamableHTTPClientTransport` against `https://mcp.nausika.app/mcp` with the `Authorization: Bearer $NAUSIKA_API_KEY` header injected via `requestInit.headers`, connects a `Client`, and prints the result of one `nausika_marine_forecast` call.
+Constructs a `StreamableHTTPClientTransport` against `https://mcp.nausika.app` with the `Authorization: Bearer $NAUSIKA_API_KEY` header injected via `requestInit.headers`, connects a `Client`, and prints the result of one `nausika_marine_forecast` call.
 
 ## Notes
 

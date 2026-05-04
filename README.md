@@ -1,6 +1,6 @@
 # Nausika MCP examples
 
-Minimal, copy-pasteable examples for connecting to the [Nausika](https://nausika.app) MCP server at `https://mcp.nausika.app/mcp`.
+Minimal, copy-pasteable examples for connecting to the [Nausika](https://nausika.app) MCP server at `https://mcp.nausika.app`.
 
 Nausika is a marine-navigation MCP server covering the Mediterranean basin (forecasts, tides, places, sea routes, geocoding). Transport is **Streamable HTTP** per the MCP specification. Authentication is OAuth 2.1 (interactive users) or an API key sent as `Authorization: Bearer <key>` (M2M integrations).
 

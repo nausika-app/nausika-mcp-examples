@@ -17,7 +17,7 @@ python marine_forecast.py
 
 ## What it does
 
-Opens a Streamable HTTP transport to `https://mcp.nausika.app/mcp` with `Authorization: Bearer $NAUSIKA_API_KEY` set on the underlying `httpx.AsyncClient`, initializes a `ClientSession`, and prints the result of one `nausika_marine_forecast` call.
+Opens a Streamable HTTP transport to `https://mcp.nausika.app` with `Authorization: Bearer $NAUSIKA_API_KEY` set on the underlying `httpx.AsyncClient`, initializes a `ClientSession`, and prints the result of one `nausika_marine_forecast` call.
 
 ## Notes
 

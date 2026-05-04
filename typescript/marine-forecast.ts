@@ -3,7 +3,7 @@
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
 
-const SERVER_URL = "https://mcp.nausika.app/mcp";
+const SERVER_URL = "https://mcp.nausika.app";
 const TOOL_NAME = "nausika_marine_forecast";
 const ARGS = { latitude: 41.387, longitude: 9.155 };
 

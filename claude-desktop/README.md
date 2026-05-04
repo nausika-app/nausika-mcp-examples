@@ -31,7 +31,7 @@ Open [`config.json`](./config.json) and merge its `mcpServers` entry into your e
   "mcpServers": {
     "nausika": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://mcp.nausika.app/mcp"]
+      "args": ["-y", "mcp-remote", "https://mcp.nausika.app"]
     }
   }
 }
