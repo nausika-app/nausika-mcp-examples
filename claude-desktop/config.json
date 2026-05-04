@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nausika": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.nausika.app/mcp"]
+    }
+  }
+}
